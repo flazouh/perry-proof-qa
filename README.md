@@ -8,3 +8,5 @@ candidate tests inside a sandbox with no network, so anything needing
 ```sh
 bun test
 ```
+
+Second probe branch, never read by the extension.
