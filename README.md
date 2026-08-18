@@ -8,3 +8,5 @@ candidate tests inside a sandbox with no network, so anything needing
 ```sh
 bun test
 ```
+
+Probe branch for the merge method bug.
